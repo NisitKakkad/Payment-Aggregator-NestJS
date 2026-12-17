@@ -1,4 +1,4 @@
-PAYMENT-AGGREGATOR (PAYFLOW) — POSTMAN API GUIDE
+PAYMENT-AGGREGATOR — POSTMAN API GUIDE
 ================================================
 
 Base URL:
